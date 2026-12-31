@@ -1,5 +1,4 @@
-# books-archive
-Philosophical-engineering archive &amp; # books-archive
+ # books-archive
 
 Philosophical-engineering archive & hybrid-systems testing framework by **Sabir Yusuf Kret** (Zakho, Kurdistan Region, Iraq).
 
